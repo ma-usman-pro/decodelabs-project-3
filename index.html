@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project 3 </title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav__logo">DecodeLabs</div>
+            
+            <button popovertarget="mobile-nav" class="nav__hamburger" aria-label="Open Navigation">☰</button>
+            
+            <div id="mobile-nav" popover class="nav__popover">
+                <ul class="nav__links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Search</a></li>
+                    <li><button class="button js-theme-toggle">Toggle Dark Mode</button></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero__container">
+                <h1 class="hero__title">Welcome to DecodeLabs</h1>
+                <button class="button button--primary js-explore-btn">Explore Projects <span class="js-click-counter"></span></button>
+            </div>
+        </section>
+        
+        <div class="content-grid">
+            <article class="card">
+                <img src="https://via.placeholder.com/300x200" alt="Abstract design pattern 1" width="300" height="200" class="card__image">
+                <h2 class="card__title">Structural Integrity</h2>
+                <p class="card__text">Mastering the fundamental relationship between content and style.</p>
+            </article>
+
+            <article class="card">
+                <img src="https://via.placeholder.com/300x200" alt="Abstract design pattern 2" width="300" height="200" class="card__image">
+                <h2 class="card__title">Semantic DOM</h2>
+                <p class="card__text">Building accessible and machine-readable HTML structures.</p>
+            </article>
+
+            <article class="card">
+                <img src="https://via.placeholder.com/300x200" alt="Abstract design pattern 3" width="300" height="200" class="card__image">
+                <h2 class="card__title">CSS Architecture</h2>
+                <p class="card__text">Utilizing BEM and DRY principles for scalable stylesheets.</p>
+            </article>
+        </div> 
+    </main>
+
+    <footer class="footer">
+        <div class="contact-info">
+            <h2 class="contact-info__title">Contact Us</h2>
+            <ul class="contact-info__list">
+                <li>Email: decodelabs.tech@gmail.com</li>
+                <li>Phone: +91 89330 06408</li>
+                <li>Location: Greater Lucknow, India</li>
+                <li>Web: www.decodelabs.tech</li>
+            </ul>
+        </div>
+    </footer>
+</body>
+</html>
